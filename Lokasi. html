@@ -1,0 +1,10 @@
+<h2>Lokasi</h2>
+<table class="data">
+<tr><th width="25%">Keterangan</th><th>Informasi</th></tr>
+<tr><td><b>Alamat</b></td><td>Jl. Padamu Negeri No. 1, Kota Contoh</td></tr>
+<tr><td><b>Telepon</b></td><td>(021) 555-0100</td></tr>
+<tr><td><b>UGD</b></td><td>Buka 24 jam, setiap hari</td></tr>
+<tr><td><b>Jam kunjungan</b></td><td>Pukul 10.00 - 12.00 dan 17.00 - 19.00</td></tr>
+</table>
+<p class="judul" style="margin-top:14px">&gt;&gt;&gt; cara menuju rumah sakit</p>
+<div class="kotak"><p>Dari terminal, naik angkutan kota jurusan Padamu Negeri dan turun di depan gerbang rumah sakit. Tersedia area parkir luas untuk mobil dan motor.</p></div>
